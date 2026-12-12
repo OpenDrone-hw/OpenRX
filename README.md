@@ -1,9 +1,8 @@
 # OpenRX
 
 OpenRX is the home of the OpenDrone open-source ExpressLRS receiver family.
-The four boards now follow the same one-board-per-repository standard as the
-rest of the OpenDrone hardware line. This repository remains open as the
-family hub, preserving its stars, issues, releases, tags, and complete history.
+Each board has its own repository, listed below. This repository is the
+family hub.
 
 <p>
 <img src="images/openrx-lite-front.png" width="200" alt="OpenRX Lite" />
@@ -26,7 +25,7 @@ family hub, preserving its stars, issues, releases, tags, and complete history.
 | OpenRX Mono | LR1121, dual band, one U.FL | [OpenDrone-hw/OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) |
 | OpenRX Gemini | Two LR1121 radios, dual band, two U.FL | [OpenDrone-hw/OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) |
 
-KiCad sources, firmware target definitions, board documentation, and future
+KiCad sources, firmware target definitions, board documentation, and
 releases live in those repositories. The family-level Rev 2 and Rev 2.1 tags
 and releases remain here as the immutable record of the original combined
 repository; their per-board assets are also available from each board repo.

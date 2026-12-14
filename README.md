@@ -25,8 +25,9 @@ family hub.
 | OpenRX Mono | LR1121, dual band, one U.FL | [OpenDrone-hw/OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) |
 | OpenRX Gemini | Two LR1121 radios, dual band, two U.FL | [OpenDrone-hw/OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) |
 
-KiCad sources, firmware target definitions, board documentation, and
-releases live in those repositories. The family-level Rev 2 and Rev 2.1 tags
+KiCad sources, board documentation, and releases live in those
+repositories. The ExpressLRS target definitions of all four boards live here,
+in [`firmware/`](firmware/). The family-level Rev 2 and Rev 2.1 tags
 and releases remain here as the immutable record of the original combined
 repository; their per-board assets are also available from each board repo.
 The Rev 2.2 tag marks the source of the production panel in `panel/`, the four

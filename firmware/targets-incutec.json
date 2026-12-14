@@ -1,0 +1,59 @@
+{
+    "opendrone": {
+        "name": "OpenDrone",
+        "rx_2400": {
+            "lite_ufl_eu": {
+                "product_name": "OpenDrone OpenRX Lite-UFL 2.4GHz RX EU",
+                "lua_name": "ORX Lite-UFL EU",
+                "layout_file": "Generic C3 2400.json",
+                "overlay": {
+                    "power_values": [5]
+                },
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "4.1.0",
+                "platform": "esp32-c3",
+                "firmware": "Unified_ESP32C3_2400_RX"
+            },
+            "lite": {
+                "product_name": "OpenDrone OpenRX Lite 2.4GHz RX",
+                "lua_name": "OpenRX Lite",
+                "layout_file": "Generic C3 2400.json",
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "4.1.0",
+                "platform": "esp32-c3",
+                "firmware": "Unified_ESP32C3_2400_RX"
+            }
+        },
+        "rx_dual": {
+            "mono_eu": {
+                "product_name": "OpenDrone OpenRX Mono Dual Band RX EU",
+                "lua_name": "OpenRX Mono EU",
+                "layout_file": "Generic C3 LR1121.json",
+                "overlay": {
+                    "power_high": 0,
+                    "power_max": 0,
+                    "power_values": [12],
+                    "power_values_dual": [-17],
+                    "radio_rfsw_ctrl": [15, 0, 12, 8, 8, 6, 0, 5]
+                },
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "4.1.0",
+                "platform": "esp32-c3",
+                "firmware": "Unified_ESP32C3_LR1121_RX"
+            },
+            "gemini": {
+                "product_name": "OpenDrone OpenRX Gemini XrossBand RX",
+                "lua_name": "OpenRX Gemini",
+                "layout_file": "Generic C3 LR1121 True Diversity.json",
+                "overlay": {
+                    "power_values_dual": [-12, -9, -6, -2],
+                    "radio_rfsw_ctrl": [15, 0, 12, 8, 8, 6, 0, 5]
+                },
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "4.1.0",
+                "platform": "esp32-c3",
+                "firmware": "Unified_ESP32C3_LR1121_RX"
+            }
+        }
+    }
+}

@@ -1,8 +1,9 @@
 # OpenRX family hub
 
 This repository is the durable family home for OpenRX. It preserves the
-combined repository history, stars, issues, tags, and releases. It does not
-own live KiCad sources or ExpressLRS target definitions after the split.
+combined repository history, stars, issues, tags, and releases, and it owns
+the ExpressLRS target definitions of every OpenRX board (`firmware/`). It does
+not own live KiCad sources after the split.
 
 ## Scope routing
 
@@ -13,14 +14,35 @@ own live KiCad sources or ExpressLRS target definitions after the split.
 | OpenRX Mono | [OpenDrone-hw/OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) |
 | OpenRX Gemini | [OpenDrone-hw/OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) |
 
-Route board design, firmware-target, validation, rendering, and release work to
-the corresponding repository. Keep family navigation and cross-board context
+Route board design, validation, rendering, and release work to the
+corresponding repository; ExpressLRS target work stays here. Keep family navigation and cross-board context
 here; historical discussion stays in Git history and GitHub threads. Do not
 copy board facts back into this repo when a link to the authoritative board
 README or AGENTS file is sufficient.
 
 The original combined source remains available through Git history and the
 `rev2` and `rev2.1` tags. Do not recreate a second live copy on this branch.
+
+## ExpressLRS targets
+
+`firmware/` is the one source of the OpenRX ExpressLRS targets. Board
+repositories link here and keep no copy.
+
+| File | Holds | Goes to |
+|---|---|---|
+| `firmware/targets.json` | `opendrone.rx_2400.lite_ufl`, `opendrone.rx_dual.mono` | [ExpressLRS/targets](https://github.com/ExpressLRS/targets), byte for byte the `opendrone` vendor block, through the fork [OpenDrone-hw/ExpressLRS-targets](https://github.com/OpenDrone-hw/ExpressLRS-targets) |
+| `firmware/targets-incutec.json` | EU builds (`lite_ufl_eu`, `mono_eu`) and the cancelled Lite and Gemini (`lite`, `gemini`) | Incutec firmware releases only, never upstream |
+
+Every entry is an `overlay` on an upstream `Generic C3` layout file, so there
+are no layout files of our own. Pins, RF switch table and power values were
+checked against the released schematics (Mono rev2.2, Lite-UFL rev2.3).
+`min_version` is the oldest release tested on hardware, ExpressLRS 4.1.0.
+Validate a change with the upstream checker in a targets checkout with both
+files merged in: `python3 .github/targets_validator.py`. A change to
+`targets.json` goes to the fork and upstream in the same step.
+
+To build, deep-merge the files into a targets checkout:
+`jq -s '.[0] * .[1] * .[2]' targets.json <this>/firmware/targets.json <this>/firmware/targets-incutec.json`.
 
 ## The production panel
 

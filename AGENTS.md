@@ -5,6 +5,8 @@ combined repository history, stars, issues, tags, and releases, and it owns
 the ExpressLRS target definitions of every OpenRX board (`firmware/`). It does
 not own live KiCad sources after the split.
 
+Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
+
 ## Scope routing
 
 | Board | Authoritative repository |

@@ -20,10 +20,13 @@ family hub.
 
 | Board | Radio and antenna | Source and releases |
 |---|---|---|
-| OpenRX Lite | SX1281, 2.4 GHz, on-board ceramic | [OpenDrone-hw/OpenRX-Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) |
+| OpenRX Lite (not in production) | SX1281, 2.4 GHz, on-board ceramic | [OpenDrone-hw/OpenRX-Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) |
 | OpenRX Lite-UFL | SX1281, 2.4 GHz, U.FL | [OpenDrone-hw/OpenRX-Lite-UFL](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL) |
 | OpenRX Mono | LR1121, dual band, one U.FL | [OpenDrone-hw/OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) |
-| OpenRX Gemini | Two LR1121 radios, dual band, two U.FL | [OpenDrone-hw/OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) |
+| OpenRX Gemini (not in production) | Two LR1121 radios, dual band, two U.FL | [OpenDrone-hw/OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) |
+
+Incutec makes and sells Lite-UFL and Mono. Lite and Gemini are not in
+production; their designs stay open source.
 
 KiCad sources, board documentation, and releases live in those
 repositories. The ExpressLRS target definitions of all four boards live here,
@@ -41,12 +44,12 @@ Incutec production repository and are not published.
 | Band | 2.4 GHz | 2.4 GHz | Dual band | Dual band, Xrossband |
 | Radio | SX1281 | SX1281 | LR1121 | 2x LR1121 |
 | Antenna | On-board ceramic | U.FL | U.FL | 2x U.FL |
-| Telemetry power | 13 dBm (20 mW) | 13 dBm (20 mW) | Up to 22 dBm (158 mW) | Up to 22 dBm (158 mW) |
+| Telemetry power | 13 dBm (20 mW) | 13 dBm (20 mW) | Fixed per band in EU firmware | 20 dBm |
 | Protocol | CRSF | CRSF | CRSF | CRSF |
 | MCU | ESP32-C3 | ESP32-C3 | ESP32-C3 | ESP32-C3 |
 | Input | 5 V pad | 5 V pad | 5 V pad | 5 V pad |
 | Firmware | ExpressLRS | ExpressLRS | ExpressLRS | ExpressLRS |
-| Flashing | Betaflight passthrough or Wi-Fi | Betaflight passthrough or Wi-Fi | Betaflight passthrough or Wi-Fi | Betaflight passthrough or Wi-Fi |
+| Flashing | Betaflight passthrough or UART | Betaflight passthrough or UART | Betaflight passthrough or UART | Betaflight passthrough or UART |
 | Dimensions | 10.0 x 11.5 mm | 10.0 x 11.5 mm | 10.0 x 17.3 mm | 17.0 x 15.7 mm |
 | PCB | 6-layer, 1.0 mm | 6-layer, 1.0 mm | 6-layer, 1.0 mm | 6-layer, 1.0 mm |
 

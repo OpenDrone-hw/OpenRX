@@ -28,30 +28,13 @@ family hub.
 Incutec makes and sells Lite-UFL and Mono. Lite and Gemini are not in
 production; their designs stay open source.
 
-KiCad sources, board documentation, and releases live in those
-repositories. The ExpressLRS target definitions of all four boards live here,
-in [`firmware/`](firmware/). The family-level Rev 2 and Rev 2.1 tags
-and releases remain here as the immutable record of the original combined
-repository; their per-board assets are also available from each board repo.
-The Rev 2.2 tag marks the source of the production panel in `panel/`, the four
-boards merged on one strip. Fab-ready manufacturing files are kept in a private
-Incutec production repository and are not published.
+Each board repository holds its KiCad source and releases; the ExpressLRS
+targets of all four live here in [`firmware/`](firmware/), and the production
+panel in `panel/`. Tags Rev 2 and Rev 2.1 are the original combined repository.
 
 ## Specifications
 
-| | Lite | Lite-UFL | Mono | Gemini |
-|---|---|---|---|---|
-| Band | 2.4 GHz | 2.4 GHz | Dual band | Dual band, Xrossband |
-| Radio | SX1281 | SX1281 | LR1121 | 2x LR1121 |
-| Antenna | On-board ceramic | U.FL | U.FL | 2x U.FL |
-| Telemetry power | 13 dBm (20 mW) | 13 dBm (20 mW) | Fixed per band in EU firmware | 20 dBm |
-| Protocol | CRSF | CRSF | CRSF | CRSF |
-| MCU | ESP32-C3 | ESP32-C3 | ESP32-C3 | ESP32-C3 |
-| Input | 5 V pad | 5 V pad | 5 V pad | 5 V pad |
-| Firmware | ExpressLRS | ExpressLRS | ExpressLRS | ExpressLRS |
-| Flashing | Betaflight passthrough or UART | Betaflight passthrough or UART | Betaflight passthrough or UART | Betaflight passthrough or UART |
-| Dimensions | 10.0 x 11.5 mm | 10.0 x 11.5 mm | 10.0 x 17.3 mm | 17.0 x 15.7 mm |
-| PCB | 6-layer, 1.0 mm | 6-layer, 1.0 mm | 6-layer, 1.0 mm | 6-layer, 1.0 mm |
+Per-board specifications are in each board repository's README.
 
 OSHWA certification is issued per board:
 [Lite BE000030](https://certification.oshwa.org/be000030.html),

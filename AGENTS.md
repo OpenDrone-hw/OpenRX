@@ -31,7 +31,7 @@ repositories link here and keep no copy.
 | File | Holds | Goes to |
 |---|---|---|
 | `firmware/targets.json` | `opendrone.rx_2400.lite_ufl`, `opendrone.rx_dual.mono` | [ExpressLRS/targets](https://github.com/ExpressLRS/targets), byte for byte the `opendrone` vendor block, through the fork [OpenDrone-hw/ExpressLRS-targets](https://github.com/OpenDrone-hw/ExpressLRS-targets) |
-| `firmware/targets-incutec.json` | EU builds (`lite_ufl_eu`, `mono_eu`) and Lite and Gemini (`lite`, `gemini`), which are not in production | Incutec firmware releases only, never upstream |
+| `firmware/targets-incutec.json` | EU test builds (`lite_ufl_eu`, `mono_eu`) for certification only, never released or shipped; Lite and Gemini (`lite`, `gemini`), which are not in production | Local builds, never upstream |
 
 Every entry is an `overlay` on an upstream `Generic C3` layout file, so there
 are no layout files of our own. Pins, RF switch table and power values were
@@ -44,7 +44,7 @@ files merged in: `python3 .github/targets_validator.py`. A change to
 To build, deep-merge the files into a targets checkout:
 `jq -s '.[0] * .[1] * .[2]' targets.json <this>/firmware/targets.json <this>/firmware/targets-incutec.json`.
 
-## The production panel
+## The sample panel
 
 `panel/` holds `OpenRX-panel-rev2.2`: the four boards joined into one 4-in-1
 panel by breakaway webs with mouse-bite rows, for combined fabrication and

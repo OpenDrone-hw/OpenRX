@@ -30,12 +30,17 @@ repositories link here and keep no copy.
 
 | File | Holds | Goes to |
 |---|---|---|
-| `firmware/targets.json` | `opendrone.rx_2400.lite_ufl`, `opendrone.rx_dual.mono` | [ExpressLRS/targets](https://github.com/ExpressLRS/targets), byte for byte the `opendrone` vendor block, through the fork [OpenDrone-hw/ExpressLRS-targets](https://github.com/OpenDrone-hw/ExpressLRS-targets) |
-| `firmware/targets-incutec.json` | EU test builds (`lite_ufl_eu`, `mono_eu`) for certification only, never released or shipped; Lite and Gemini (`lite`, `gemini`), which are not in production | Local builds, never upstream |
+| `firmware/targets.json` | `opendrone.rx_2400.lite_ufl`, `opendrone.rx_dual.mono` | [ExpressLRS/targets](https://github.com/ExpressLRS/targets), byte for byte the `opendrone` vendor block, through the fork [OpenDrone-hw/ExpressLRS-targets](https://github.com/OpenDrone-hw/ExpressLRS-targets): [ExpressLRS/Targets pull request 280](https://github.com/ExpressLRS/Targets/pull/280) |
+| `firmware/targets-incutec.json` | Lite and Gemini (`lite`, `gemini`), which are not in production | Local builds, never upstream |
+
+One target per board serves every region. The region is a build option: EU
+`Regulatory_Domain_EU_CE_2400` and `eu_868`, US `Regulatory_Domain_ISM_2400`
+and `fcc_915`.
 
 Every entry is an `overlay` on an upstream `Generic C3` layout file, so there
 are no layout files of our own. Pins, RF switch table and power values were
-checked against the released schematics (Mono rev2.2, Lite-UFL rev2.3).
+checked against the released schematics (Mono rev2.2, Lite-UFL rev2.3); Mono
+rev2.3 and Lite-UFL rev2.4 have the same pins and RF path.
 `min_version` is the oldest release tested on hardware, ExpressLRS 4.1.0.
 Validate a change with the upstream checker in a targets checkout with both
 files merged in: `python3 .github/targets_validator.py`. A change to

@@ -23,7 +23,9 @@ The OpenDrone ExpressLRS receivers. Each receiver has its own repository.
 | OpenRX Mono | LR1121, dual band, one U.FL | [OpenDrone-hw/OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) |
 | OpenRX Gemini (not in production) | Two LR1121 radios, dual band, two U.FL | [OpenDrone-hw/OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) |
 
-The ExpressLRS targets are in [firmware/](firmware/).
+The ExpressLRS targets are in [firmware/](firmware/). What a receiver ships with
+and how to update it is in its own README: [Lite-UFL](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL#firmware),
+[Mono](https://github.com/OpenDrone-hw/OpenRX-Mono#firmware).
 
 ## Specifications
 

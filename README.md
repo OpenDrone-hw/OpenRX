@@ -1,6 +1,6 @@
 # OpenRX
 
-The OpenDrone ExpressLRS receivers. Each board has its own repository.
+The OpenDrone ExpressLRS receivers. Each receiver has its own repository.
 
 <p>
 <img src="images/openrx-lite-front.png" width="200" alt="OpenRX Lite" />
@@ -14,22 +14,24 @@ The OpenDrone ExpressLRS receivers. Each board has its own repository.
 [![Discord](https://img.shields.io/badge/Discord-%23receivers-5865F2?logo=discord&logoColor=white)](https://discord.com/channels/1494019459822653512/1494758332903456969)
 [![Video](https://img.shields.io/badge/YouTube-How%20ExpressLRS%20Receivers%20Work-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=ssmQkRkXE84)
 
-## Board repositories
+## Repositories
 
-| Board | Radio and antenna | Source and releases |
+| Receiver | Radio and antenna | Source and releases |
 |---|---|---|
-| OpenRX Lite (not in production) | SX1281, 2.4 GHz, on-board ceramic | [OpenDrone-hw/OpenRX-Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) |
+| OpenRX Lite (not in production) | SX1281, 2.4 GHz, built-in ceramic | [OpenDrone-hw/OpenRX-Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) |
 | OpenRX Lite-UFL | SX1281, 2.4 GHz, U.FL | [OpenDrone-hw/OpenRX-Lite-UFL](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL) |
 | OpenRX Mono | LR1121, dual band, one U.FL | [OpenDrone-hw/OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) |
 | OpenRX Gemini (not in production) | Two LR1121 radios, dual band, two U.FL | [OpenDrone-hw/OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) |
 
-The ExpressLRS targets are in [firmware/](firmware/).
+The ExpressLRS targets are in [firmware/](firmware/). What a receiver ships with
+and how to update it is in its own README: [Lite-UFL](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL#firmware),
+[Mono](https://github.com/OpenDrone-hw/OpenRX-Mono#firmware).
 
 ## Specifications
 
-Per-board specifications are in each board repository's README.
+The specifications of each receiver are in its own README.
 
-OSHWA certification is issued per board:
+OSHWA certification is issued per receiver:
 [Lite BE000030](https://certification.oshwa.org/be000030.html),
 [Lite-UFL BE000031](https://certification.oshwa.org/be000031.html),
 [Mono BE000032](https://certification.oshwa.org/be000032.html), and
@@ -42,7 +44,7 @@ What pairs with what, and what is available:
 
 ## Contributing
 
-Choose the board repository above for hardware changes. Family-wide questions
+Choose the repository above for hardware changes. Family-wide questions
 and historical discussion remain welcome here. See
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
